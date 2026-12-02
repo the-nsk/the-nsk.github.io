@@ -24,7 +24,7 @@ function renderProjects() {
     const cover=document.createElement('div');cover.className='project-cover';
     const image=document.createElement('img');image.src=`assets/${project.cover}`;image.alt=project.title;image.loading='lazy';image.width=768;image.height=600;
     if (project.coverPosition) image.style.objectPosition = project.coverPosition;
-    const category=document.createElement('span');category.className='category';category.textContent=project.id === 'crea-altus' ? project.description : project.category;
+    const category=document.createElement('span');category.className='category';category.textContent=project.category;
     const title=document.createElement('h3');title.textContent=project.title;
     const description=document.createElement('p');description.textContent=project.description;
     cover.append(image,category);card.append(cover,title,description);grid.append(card);
