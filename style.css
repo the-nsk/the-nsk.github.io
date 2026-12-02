@@ -90,7 +90,7 @@ body:not(.project-page) .header:after{content:'';position:absolute;left:0;right:
 .case-images:is([data-project="crea-altus"], [data-project="gwarant-kontrol"], [data-project="berelocated-report"], [data-project^="architektka-kwiatow-"]) .case-zoom img { width: 100%; max-height: none; }
 .project-card:is([data-project="berelocated-report"], [data-project^="architektka-kwiatow-"]) .category { top: 0; left: 0; bottom: auto; right: auto; }
 
-.case-images[data-project="crea-altus"] { width: min(100%, 68ch); margin-inline: auto; }
+.case-images[data-project="crea-altus"] { width: min(100%, 68ch); margin-inline: auto; gap: 0; }
 .case-copy { margin-top: clamp(24px, 5vw, 72px); }
 .case-copy:first-child { margin-top: 0; }
 .case-copy h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.15; margin: 0 0 .55em; }
