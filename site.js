@@ -46,6 +46,14 @@ if(caseRoot){
     document.title=`${project.title} — The NSK`;
     document.getElementById('case-title').textContent=project.title;
     document.getElementById('case-category').textContent=project.id === 'crea-altus' ? project.description : project.category;
+    if (project.layout === 'poster-pair') {
+      document.getElementById('case-category').hidden = true;
+      caseRoot.classList.add('poster-pair');
+      const caption = document.createElement('p');
+      caption.className = 'poster-caption';
+      caption.textContent = project.description;
+      caseRoot.after(caption);
+    }
     for(const [index, file] of project.images.entries()){
       const section = project.sections?.[index];
       if (section && project.id !== 'crea-altus') {
@@ -62,6 +70,7 @@ if(caseRoot){
         caseRoot.append(copy);
       }
       const img=document.createElement('img');img.src=`assets/${file}`;img.alt=`${project.title} â€” ${project.description}`;img.loading='lazy';if(section) img.alt=section.alt; else if(project.imageAlt) img.alt=project.imageAlt;
+      if (project.altTexts) img.alt = project.altTexts[index];
       if(project.zoomable){
         const fullSize=document.createElement('a');
         fullSize.className='case-zoom';

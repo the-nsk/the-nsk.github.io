@@ -94,3 +94,11 @@ body:not(.project-page) .header:after{content:'';position:absolute;left:0;right:
 .case-copy:first-child { margin-top: 0; }
 .case-copy h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1.15; margin: 0 0 .55em; }
 .case-copy p { font-size: clamp(1rem, 1.6vw, 1.25rem); line-height: 1.55; margin: .65em 0; }
+
+.case-images.poster-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(8px, 2vw, 24px);
+}
+.poster-pair .case-zoom, .poster-pair .case-zoom img { width: 100%; max-height: none; }
+.poster-caption { margin: 1.25em 0 0; font-size: clamp(18px, 2vw, 26px); }

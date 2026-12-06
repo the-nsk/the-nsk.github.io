@@ -3,6 +3,17 @@ window.NSK = {
   contacts: {email:'lvlybait@gmail.com', telegram:'https://t.me/lvelyba1t', instagram:'https://www.instagram.com/the.nsk.art/'},
   projects: [
     {
+      "id": "free-will",
+      "title": "FREE WILL™ — Bottled Freedom of Choice",
+      "category": "Poster design",
+      "description": "A two-poster campaign for people who want to make their own decisions and prefer to buy them ready-made.",
+      "cover": "free-will-aqua.png",
+      "layout": "poster-pair",
+      "images": ["free-will-aqua.png", "free-will-lilac.png"],
+      "altTexts": ["Aqua perfume bottle on deep teal glass with the slogan Now 20% freer", "Gold fingerprint on aqua glass against lilac with the question Didn’t you use to have one?"],
+      "zoomable": true
+    },
+    {
       "id": "crea-altus",
       "title": "Crea Altus",
       "category": "Visual identity",
