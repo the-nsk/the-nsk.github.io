@@ -1,6 +1,5 @@
 // Add the confirmed destinations here. Empty values are displayed as plain text.
 window.NSK = {
-  contacts: {email:'lvlybait@gmail.com', telegram:'https://t.me/lvelyba1t', instagram:'https://www.instagram.com/nsk.etc/', threads:'https://www.threads.com/@nsk.etc'},
   projects: [
     {
       "id": "free-will",
