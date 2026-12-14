@@ -1,6 +1,6 @@
 const {contacts, projects} = window.NSK;
 document.querySelectorAll('[data-contacts]').forEach(container => {
-  for (const [key,label] of [['email','e-mail'],['telegram','telegram'],['instagram','instagram']]) {
+  for (const [key,label] of [['email','e-mail'],['telegram','telegram'],['instagram','instagram'],['threads','threads']]) {
     const target = contacts[key];
     const item = document.createElement(target ? 'a' : 'span');
     item.className = 'contact-link'; item.textContent = label;
