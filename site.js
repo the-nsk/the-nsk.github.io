@@ -54,7 +54,7 @@ if(caseRoot){
         }
         caseRoot.append(copy);
       }
-      const img=document.createElement('img');img.src=`assets/${file}`;img.alt=`${project.title} â€” ${project.description}`;img.loading='lazy';if(section) img.alt=section.alt; else if(project.imageAlt) img.alt=project.imageAlt;
+      const img=document.createElement('img');img.src=`assets/${file}`;img.alt=`${project.title} — ${project.description}`;img.loading='lazy';if(section) img.alt=section.alt; else if(project.imageAlt) img.alt=project.imageAlt;
       if (project.altTexts) img.alt = project.altTexts[index];
       if(project.zoomable){
         const fullSize=document.createElement('a');
